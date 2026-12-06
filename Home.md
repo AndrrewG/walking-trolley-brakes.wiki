@@ -32,6 +32,7 @@ A 3D-printable, adjustable axle-friction retrofit for wooden baby walkers/trolle
 
 ### 2. Assemble the Bushings & Clamps
 1. Press one **top-hat bushing** into each `16 mm` hole from the **outside** (wheel side) so the `1.92 mm` flange sits flush against the outer face of the wood frame (replacing the stock laser-cut wood thrust washers) and the slotted collet tail protrudes on the inside.
+   > **Fit note:** My Irwin `16 mm` flat spade bit cut a `16.3 mm` hole in the wood frame, so the bushing barrel is sized to `16.35 mm` OD (a light, fingers-only press fit). Different spade bits may cut slightly larger or smaller—if yours is tighter or looser, adjust `bushing_barrel_od` in [`generate_parts.py`](https://github.com/AndrrewG/walking-trolley-brakes/blob/main/generate_parts.py) to match your measured hole.
 2. Press an **M3 hex nut** into the hexagonal pocket of each **split pinch-clamp** and thread in an `M3 × 12 mm` (or longer) screw loosely.
 3. Slip a clamp onto each protruding collet tail on the **inside** of the frame (orient the clamping ears away from the cargo bay tray to preserve clearance).
 4. Assemble the `12 mm` dowel axles and wheels as normal.
